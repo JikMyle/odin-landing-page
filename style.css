@@ -92,7 +92,7 @@ body > * {
     display: flex;
     width: fit-content;
     text-decoration: none;
-    padding: 10px 32px;
+    padding: 12px 36px;
     border-radius: 8px;
     font-weight: 900;
 }
@@ -157,4 +157,38 @@ body > * {
     font-size: 24px;
     text-align: end;
     font-weight: 900;
+}
+
+.coa-section {
+    padding-top: 50px;
+    padding-bottom: 75px;
+}
+
+.coa-section .call-to-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 0 10%;
+    padding: 60px 120px;
+    border-radius: 8px;
+}
+
+.coa-section .call-to-action div {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.coa-section .call-to-action div > * {
+    margin: 0;
+}
+
+.coa-section .call-to-action .main-text {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.coa-section .call-to-action .button {
+    border: 2px solid #f9faf8   ;
 }
