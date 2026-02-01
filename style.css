@@ -19,6 +19,7 @@ body > * {
 .hero .main-text {
     font-size: 48px;
     font-weight: 900;
+    margin: 0;
 }
 
 .hero .logo-text {
@@ -59,16 +60,12 @@ body > * {
     align-items: top;
     gap: 100px;
     
-    margin: 50px 5%;
+    margin: 50px 0;
 }
 
 .hero .main div {
     flex: 2 1 55%;
     height: fit-content;
-}
-
-.hero .main div :first-child {
-    margin-top: 0;
 }
 
 .hero .main figure {
@@ -86,10 +83,18 @@ body > * {
     color: #1f2937;
 }
 
-
-
 .button, .call-to-action {
     background-color: #3882f6;
+    color: #f9faf8;
+}
+
+.button {
+    display: flex;
+    width: fit-content;
+    text-decoration: none;
+    padding: 10px 32px;
+    border-radius: 8px;
+    font-weight: 900;
 }
 
 .information .header-text {
