@@ -1,0 +1,46 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.hero, .footer {
+    background-color: #1f2937;
+}
+
+.hero .logo-text, .hero .main-text, .call-to-action p {
+    color: #f9faf8;
+}
+
+.hero .main-text {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero .logo-text {
+    font-size: 24px;
+}
+
+.hero .secondary-text, .hero .link-text {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+
+.button, .call-to-action {
+    background-color: #3882f6;
+}
+
+.information .header-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.quote {
+    background-color: #e5e7eb;
+}
+
+.quote p {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
